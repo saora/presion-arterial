@@ -45,6 +45,8 @@ import {
   initializeProfilePage,
 } from "../src/pages/profile/profile";
 
+import { renderStatsPage, initializeStatsPage } from "../src/pages/stats/stats";
+
 export async function initializeApp(): Promise<void> {
   console.log("APP: initializeApp");
 
