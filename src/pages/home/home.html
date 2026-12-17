@@ -1,71 +1,64 @@
 <section id="page-home" class="page active">
-  <div class="page-header home-page-header">
-    <div class="home-page-header-copy">
-      <h2>Estadísticas</h2>
-      <p>Visualiza la evolución de tus mediciones.</p>
+  <header class="dashboard-welcome">
+    <div>
+      <span class="dashboard-eyebrow">TU RESUMEN DE SALUD</span>
+      <h2>Hola, bienvenido</h2>
+      <p>Revisa cómo evoluciona tu presión arterial.</p>
     </div>
-    <button
-      type="button"
-      class="home-profile-icon"
-      data-show-page="profile"
-      aria-label="Abrir perfil de usuario"
-    >
-      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-        <circle cx="12" cy="8" r="3.5" />
-        <path d="M5.5 20a6.5 6.5 0 0 1 13 0" />
-      </svg>
+    <button type="button" class="home-profile-icon" data-show-page="profile" aria-label="Abrir perfil">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5.5 20a6.5 6.5 0 0 1 13 0"/></svg>
     </button>
-  </div>
+  </header>
 
-  <div class="dashboard-summary-header">
-    <span>última medición</span>
-  </div>
-
-  <div class="dashboard-summary">
-    <article class="summary-card summary-card-primary">
-      <div class="summary-card-content">
-        <span class="summary-label">Sistólica</span>
-        <strong id="latest-sistolica">118</strong>
-        <small>mmHg</small>
+  <section class="latest-reading-card" aria-labelledby="latest-reading-title">
+    <div class="latest-reading-top">
+      <div>
+        <span class="dashboard-eyebrow dashboard-eyebrow-light">ÚLTIMA MEDICIÓN</span>
+        <h3 id="latest-reading-title">Presión arterial</h3>
       </div>
-    </article>
+      <span class="reading-status"><span></span> Registro personal</span>
+    </div>
+    <div class="latest-pressure">
+      <strong><span id="latest-sistolica">--</span><i>/</i><span id="latest-diastolica">--</span></strong>
+      <span>mmHg</span>
+    </div>
+    <div class="latest-reading-divider"></div>
+    <div class="latest-reading-meta">
+      <div><span>Sistólica</span><strong id="latest-sistolica-caption">--</strong></div>
+      <div><span>Diastólica</span><strong id="latest-diastolica-caption">--</strong></div>
+      <div class="latest-pulse"><span>♥ Pulso</span><strong><span id="latest-pulso">--</span> <small>lpm</small></strong></div>
+    </div>
+  </section>
 
-    <article class="summary-card">
-      <div class="summary-card-content">
-        <span class="summary-label">Diastólica</span>
-        <strong id="latest-diastolica">76</strong>
-        <small>mmHg</small>
-      </div>
-    </article>
+  <button type="button" class="dashboard-add-button" data-show-page="register">
+    <span class="dashboard-add-icon">+</span>
+    <span><strong>Registrar medición</strong><small>Agrega una nueva lectura</small></span>
+    <span class="dashboard-add-arrow">›</span>
+  </button>
 
-    <article class="summary-card">
-      <div class="summary-card-content">
-        <span class="summary-label">Pulso</span>
-        <strong id="latest-pulso">72</strong>
-        <small>lpm</small>
-      </div>
-    </article>
-  </div>
-
-  <div class="dashboard-panel dashboard-chart-panel">
-    <div class="dashboard-panel-header dashboard-chart-header">
-      <div class="chart-panel-title chart-panel-title--empty" aria-hidden="true"></div>
-
+  <section class="dashboard-section">
+    <div class="dashboard-section-heading">
+      <div><span class="dashboard-eyebrow">TENDENCIA</span><h3>Tu evolución</h3></div>
       <div class="chart-period-toggle" aria-label="Selecciona el período del gráfico">
         <button type="button" class="chart-period-button active" data-chart-period="week" aria-pressed="true">Semana</button>
         <button type="button" class="chart-period-button" data-chart-period="month" aria-pressed="false">Mes</button>
       </div>
     </div>
-
-    <div class="chart-card chart-card-stats" aria-live="polite">
-      <div class="chart-line chart-line-week" id="week-chart-bars" aria-label="Gráfica semanal"></div>
-      <div class="chart-line chart-line-month is-hidden" id="month-chart-line" aria-label="Gráfica mensual"></div>
+    <div class="dashboard-panel dashboard-chart-panel">
+      <div class="chart-card chart-card-stats" aria-live="polite">
+        <div class="chart-line chart-line-week" id="week-chart-bars" aria-label="Gráfica semanal"></div>
+        <div class="chart-line chart-line-month is-hidden" id="month-chart-line" aria-label="Gráfica mensual"></div>
+      </div>
+      <div class="chart-panel-legend" aria-label="Leyenda del gráfico">
+        <span class="legend-item legend-sistolica"><i></i>Sistólica</span>
+        <span class="legend-item legend-diastolica"><i></i>Diastólica</span>
+        <span class="legend-item legend-pulso"><i></i>Pulso</span>
+      </div>
     </div>
+  </section>
 
-    <div class="chart-panel-legend" aria-label="Leyenda del gráfico">
-      <span class="legend-item legend-sistolica"><i></i>Sistólica</span>
-      <span class="legend-item legend-diastolica"><i></i>Diastólica</span>
-      <span class="legend-item legend-pulso"><i></i>Pulso</span>
-    </div>
-  </div>
+  <section class="dashboard-tip">
+    <span class="dashboard-tip-icon">i</span>
+    <p><strong>Consejo para una medición confiable</strong><br>Descansa sentado durante cinco minutos y mantén el brazo apoyado a la altura del corazón.</p>
+  </section>
 </section>
