@@ -1,0 +1,15 @@
+<section id="page-stats" class="page stats-page" hidden>
+  <header class="page-header stats-header"><h2>Estadísticas</h2></header>
+  <div class="stats-filters" role="group" aria-label="Período de estadísticas">
+    <button type="button" class="stats-filter" data-stats-period="week">7 días</button>
+    <button type="button" class="stats-filter active" data-stats-period="month">30 días</button>
+    <button type="button" class="stats-filter" data-stats-period="year">1 año</button>
+  </div>
+  <section class="stats-section"><h3>Evolución de tu presión</h3><div id="statsChart" class="stats-chart" aria-label="Gráfica de presión arterial"></div></section>
+  <div class="stats-average-grid">
+    <article class="stats-average"><span>Promedio Sistólica</span><strong id="averageSystolic">--</strong><small>mmHg</small></article>
+    <article class="stats-average"><span>Promedio Diastólica</span><strong id="averageDiastolic">--</strong><small>mmHg</small></article>
+    <article class="stats-average"><span>Promedio Pulso</span><strong id="averagePulse">--</strong><small>bpm</small></article>
+  </div>
+  <p id="statsInsight" class="stats-insight">Registra mediciones para consultar tu evolución.</p>
+</section>
