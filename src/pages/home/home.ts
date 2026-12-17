@@ -68,17 +68,23 @@ function updateLatestMeasurement(record?: BloodPressureRecord): void {
   const systolica = document.getElementById("latest-sistolica");
   const diastolica = document.getElementById("latest-diastolica");
   const pulso = document.getElementById("latest-pulso");
+  const systolicCaption = document.getElementById("latest-sistolica-caption");
+  const diastolicCaption = document.getElementById("latest-diastolica-caption");
 
   if (!record) {
     systolica && (systolica.textContent = "--");
     diastolica && (diastolica.textContent = "--");
     pulso && (pulso.textContent = "--");
+    systolicCaption && (systolicCaption.textContent = "--");
+    diastolicCaption && (diastolicCaption.textContent = "--");
     return;
   }
 
   systolica && (systolica.textContent = String(record.sistolica));
   diastolica && (diastolica.textContent = String(record.diastolica));
   pulso && (pulso.textContent = String(record.pulso));
+  systolicCaption && (systolicCaption.textContent = String(record.sistolica));
+  diastolicCaption && (diastolicCaption.textContent = String(record.diastolica));
 }
 
 function renderChart(records: BloodPressureRecord[]): void {
