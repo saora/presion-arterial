@@ -21,12 +21,12 @@ type HistoryPeriod =
   | "all"
   | "day"
   | "week"
-  | "month";
+  | "month"\n  | "year";
 
 
 let allRecords: BloodPressureRecord[] = [];
 
-let currentPeriod: HistoryPeriod = "all";
+let currentPeriod: HistoryPeriod = "week";
 let pendingDeleteId: number | undefined;
 let deleteModalCloseTimeout: number | undefined;
 let deleteConfirmationLocked = false;
