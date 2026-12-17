@@ -439,8 +439,14 @@ function filterRecords(
   }
 
   if (period === "month") {
-    startDate.setMonth(
-      now.getMonth() - 1,
+    startDate.setDate(
+      now.getDate() - 30,
+    );
+  }
+
+  if (period === "year") {
+    startDate.setFullYear(
+      now.getFullYear() - 1,
     );
   }
 
