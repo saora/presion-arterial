@@ -7,6 +7,7 @@ import "../src/styles/chart.css";
 import "../src/styles/scan.css";
 import "../src/styles/history.css";
 import "../src/styles/profile.css";
+import "../src/styles/app-theme.css";
 
 import appTemplate from "./app.html?raw";
 
