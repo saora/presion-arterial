@@ -63,14 +63,16 @@ export async function initializeApp(): Promise<void> {
     .replace("{{REGISTER}}", renderRegisterPage())
     .replace("{{SCAN}}", renderScanPage())
     .replace("{{HISTORY}}", renderHistoryPage())
-    .replace("{{PROFILE}}", renderProfilePage())\n    .replace("{{STATS}}", renderStatsPage())
+    .replace("{{PROFILE}}", renderProfilePage())
+    .replace("{{STATS}}", renderStatsPage())
     .replace("{{NAVIGATION}}", renderNavigation());
 
   initializeHomePage();
   initializeRegisterPage();
   initializeHistoryPage();
   initializeScanPage();
-  initializeProfilePage();\n  initializeStatsPage();
+  initializeProfilePage();
+  initializeStatsPage();
   initializeNavigation((page) => {
     if (page === "history") {
       refreshHistoryPage();
