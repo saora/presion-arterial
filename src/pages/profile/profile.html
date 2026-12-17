@@ -1,91 +1,32 @@
-<section id="page-profile" class="page profile-page" hidden>
-  <div class="page-header page-header-inline">
-    <button
-      type="button"
-      class="page-back-button"
-      data-show-page="home"
-      aria-label="Volver a Inicio"
-    >
-      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-        <path
-          d="M15 18L9 12L15 6"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="2.3"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-        />
-      </svg>
-    </button>
-
-    <div class="page-header-copy">
-      <h2>Perfil</h2>
-      <p>Datos del usuario</p>
+<section id="page-profile" class="page profile-page settings-page" hidden>
+  <header class="page-header settings-header"><h2>Ajustes</h2></header>
+  <div class="settings-list">
+    <div class="settings-row settings-reminder">
+      <span class="settings-icon" aria-hidden="true">♧</span>
+      <div class="settings-copy"><strong>Recordatorios</strong><small>Recibir aviso para registrar tu presión arterial</small></div>
+      <label class="settings-switch"><input id="reminderEnabled" type="checkbox" aria-label="Activar recordatorios"><span></span></label>
     </div>
+    <div class="settings-row">
+      <span class="settings-icon" aria-hidden="true">▱</span>
+      <div class="settings-copy"><strong>Unidad de medida</strong><small>Presión arterial</small></div>
+      <span class="settings-value">mmHg</span>
+    </div>
+    <div class="settings-row">
+      <span class="settings-icon" aria-hidden="true">♡</span>
+      <div class="settings-copy"><strong>Rango saludable</strong><small>Objetivo de referencia</small></div>
+      <span class="settings-value">Normal</span>
+    </div>
+    <button type="button" id="exportMeasurements" class="settings-row settings-action">
+      <span class="settings-icon" aria-hidden="true">⇩</span>
+      <span class="settings-copy"><strong>Exportar datos</strong><small>Descargar archivo CSV</small></span>
+      <span class="settings-chevron">›</span>
+    </button>
+    <button type="button" id="aboutApp" class="settings-row settings-action">
+      <span class="settings-icon" aria-hidden="true">ⓘ</span>
+      <span class="settings-copy"><strong>Acerca de</strong></span>
+      <span class="settings-chevron">›</span>
+    </button>
   </div>
-
-  <div class="profile-content">
-    <section class="profile-card" aria-labelledby="profileDetailsTitle">
-      <div class="profile-card-heading">
-        <div class="profile-avatar" aria-hidden="true">
-          <svg viewBox="0 0 24 24" focusable="false">
-            <circle cx="12" cy="8" r="3.5" />
-            <path d="M5.5 20a6.5 6.5 0 0 1 13 0" />
-          </svg>
-        </div>
-        <div>
-          <h3 id="profileDetailsTitle">Información personal</h3>
-          <p>@sortuno83</p>
-        </div>
-      </div>
-
-      <dl class="profile-details">
-        <div class="profile-detail">
-          <dt>Nombre</dt>
-          <dd>Salvador</dd>
-        </div>
-        <div class="profile-detail">
-          <dt>Apellido</dt>
-          <dd>Ortuño</dd>
-        </div>
-        <div class="profile-detail">
-          <dt>Fecha Nac.</dt>
-          <dd>17/09/1983</dd>
-        </div>
-        <div class="profile-detail">
-          <dt>Peso</dt>
-          <dd>82 <span>kg</span></dd>
-        </div>
-        <div class="profile-detail">
-          <dt>Estatura</dt>
-          <dd>1.70 <span>m</span></dd>
-        </div>
-        <div class="profile-detail">
-          <dt>Edad calculada</dt>
-          <dd>43 <span>años</span></dd>
-        </div>
-        <div class="profile-detail profile-detail-date">
-          <dt>Última medición de peso</dt>
-          <dd>Sin registrar</dd>
-        </div>
-        <div class="profile-detail profile-detail-date">
-          <dt>Última medición de estatura</dt>
-          <dd>Sin registrar</dd>
-        </div>
-      </dl>
-
-      <div class="profile-actions">
-        <button type="button" class="profile-button profile-button-add">
-          <span aria-hidden="true">+</span>
-          Agregar datos
-        </button>
-        <button type="button" class="profile-button profile-button-edit">
-          Editar
-        </button>
-        <button type="button" class="profile-button profile-button-delete">
-          Eliminar
-        </button>
-      </div>
-    </section>
-  </div>
+  <p class="settings-privacy"><span aria-hidden="true">▣</span> Tus datos se guardan solo en tu dispositivo y están protegidos.</p>
+  <p id="settingsFeedback" class="settings-feedback" aria-live="polite"></p>
 </section>
