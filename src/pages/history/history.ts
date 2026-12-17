@@ -21,7 +21,8 @@ type HistoryPeriod =
   | "all"
   | "day"
   | "week"
-  | "month"\n  | "year";
+  | "month"
+  | "year";
 
 
 let allRecords: BloodPressureRecord[] = [];
