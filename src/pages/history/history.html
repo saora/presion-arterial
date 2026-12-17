@@ -1,54 +1,9 @@
 <section id="page-history" class="page" hidden>
-
-  <div class="page-header history-page-header">
-    <h2>Historial</h2>
-    <p>Consulta tus mediciones anteriores.</p>
+  <div class="page-header history-page-header"><h2>Historial</h2></div>
+  <div class="history-filters" role="group" aria-label="Filtrar historial">
+    <button type="button" class="history-filter active" data-period="week" aria-pressed="true">7 días</button>
+    <button type="button" class="history-filter" data-period="month" aria-pressed="false">30 días</button>
+    <button type="button" class="history-filter" data-period="year" aria-pressed="false">1 año</button>
   </div>
-
-
-  <div class="history-filters">
-
-    <button
-      type="button"
-      class="history-filter active"
-      data-period="all"
-    >
-      Todas
-    </button>
-
-    <button
-      type="button"
-      class="history-filter"
-      data-period="day"
-    >
-      Día
-    </button>
-
-    <button
-      type="button"
-      class="history-filter"
-      data-period="week"
-    >
-      Semana
-    </button>
-
-    <button
-      type="button"
-      class="history-filter"
-      data-period="month"
-    >
-      Mes
-    </button>
-
-  </div>
-
-  <div
-    id="historyContent"
-    class="history-content"
-  >
-    <div class="history-loading">
-      Cargando mediciones...
-    </div>
-  </div>
-
+  <div id="historyContent" class="history-content"><div class="history-loading">Cargando mediciones...</div></div>
 </section>
