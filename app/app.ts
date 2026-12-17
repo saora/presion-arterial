@@ -45,6 +45,8 @@ import {
   initializeProfilePage,
 } from "../src/pages/profile/profile";
 
+import { renderStatsPage, initializeStatsPage } from "../src/pages/stats/stats";
+
 export async function initializeApp(): Promise<void> {
   console.log("APP: initializeApp");
 
@@ -62,6 +64,7 @@ export async function initializeApp(): Promise<void> {
     .replace("{{SCAN}}", renderScanPage())
     .replace("{{HISTORY}}", renderHistoryPage())
     .replace("{{PROFILE}}", renderProfilePage())
+    .replace("{{STATS}}", renderStatsPage())
     .replace("{{NAVIGATION}}", renderNavigation());
 
   initializeHomePage();
@@ -69,6 +72,7 @@ export async function initializeApp(): Promise<void> {
   initializeHistoryPage();
   initializeScanPage();
   initializeProfilePage();
+  initializeStatsPage();
   initializeNavigation((page) => {
     if (page === "history") {
       refreshHistoryPage();

@@ -147,7 +147,7 @@ function updateBottomNavigation(page: string): void {
   const bottomNavigation =
     document.querySelector<HTMLElement>(".bottom-navigation");
   const hideBottomNavigation =
-    page === "register" || page === "scan" || page === "profile";
+    page === "register" || page === "scan";
 
   if (bottomNavigation) {
     bottomNavigation.hidden = hideBottomNavigation;

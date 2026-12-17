@@ -21,12 +21,13 @@ type HistoryPeriod =
   | "all"
   | "day"
   | "week"
-  | "month";
+  | "month"
+  | "year";
 
 
 let allRecords: BloodPressureRecord[] = [];
 
-let currentPeriod: HistoryPeriod = "all";
+let currentPeriod: HistoryPeriod = "week";
 let pendingDeleteId: number | undefined;
 let deleteModalCloseTimeout: number | undefined;
 let deleteConfirmationLocked = false;
@@ -438,8 +439,14 @@ function filterRecords(
   }
 
   if (period === "month") {
-    startDate.setMonth(
-      now.getMonth() - 1,
+    startDate.setDate(
+      now.getDate() - 30,
+    );
+  }
+
+  if (period === "year") {
+    startDate.setFullYear(
+      now.getFullYear() - 1,
     );
   }
 
